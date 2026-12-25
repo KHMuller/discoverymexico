@@ -2,6 +2,7 @@ title: Discovery México
 description: Selección archivada de artículos de Discovery Mexico sobre historia, arqueología, cultura y ecología de México.
 url: "https://khmuller.github.io"
 baseurl: "/discoverymexico"
+canonical_url: "https://www.discoverymexico.com"
 lang: es
 timezone: America/Mexico_City
 markdown: kramdown

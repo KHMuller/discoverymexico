@@ -224,11 +224,6 @@ header > div > h1 > a {
 header > div > h1 > a:hover {
     color: #efefef;
     text-decoration: none;
-}   
-
-header > div > h1 > a > span {
-    font-size: 1rem;
-    font-weight: 100;
 }
 
 /* Banner Figure ----------------------------------------------------------------- */
