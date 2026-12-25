@@ -1,7 +1,7 @@
 title: Discovery México
 description: Selección archivada de artículos de Discovery Mexico sobre historia, arqueología, cultura y ecología de México.
-url: "https://khmuller.github.io"
-baseurl: "/discoverymexico"
+url: "https://www.discoverymexico.com"
+baseurl: ""
 canonical_url: "https://www.discoverymexico.com"
 lang: es
 timezone: America/Mexico_City
@@ -10,7 +10,7 @@ permalink: pretty
 
 # GitHub Pages project site under KHMuller.
 # Repository: KHMuller/discoverymexico
-# Published URL: https://khmuller.github.io/discoverymexico/
+# Published URL: https://www.discoverymexico.com/
 
 exclude:
   - old
