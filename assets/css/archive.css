@@ -6,6 +6,31 @@ header > div.wrapper {
     position: relative;
     max-width: 1300px;
     margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem 1.5rem;
+}
+
+header nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header nav a {
+    color: var(--color1);
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+header nav a:hover {
+    color: var(--color1);
+    text-decoration: underline;
 }
 
 main h1 {
@@ -52,22 +77,13 @@ main h3 {
 }
 
 @media only screen and (max-width: 767px) {
-    .menu-content ul {
-        grid-template-columns: 1fr;
-    }
-
     header > div > h1 {
         font-size: 1.35rem;
-        padding-right: 2.5rem;
     }
 }
 
 @media only screen and (min-width: 768px) {
     .page-links {
         grid-template-columns: 1fr 1fr;
-    }
-
-    .menu-content ul {
-        grid-template-columns: 1fr;
     }
 }
